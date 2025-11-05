@@ -1,0 +1,5 @@
+airflow.cfg
+dags/__pycache__/
+logs/
+dags/utils/__pycache__/
+.env
